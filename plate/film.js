@@ -1,12 +1,13 @@
 (() => {
-  const FRAME_COUNT = 344;
+  const FRAME_COUNT = 360;
   const BG = '#eeedf1';
   // Where the bowl sits in the footage (fractions of frame width/height).
   const FOCUS = { x: 0.65, y: 0.52 };
   // Scroll progress -> frame. The pour is quick in the footage, so it gets
-  // more scroll; the opening and closing hold still for the titles.
+  // more scroll; the dissolve into the close-up passes quickly; the opening
+  // and closing hold still for the titles.
   const KNOTS = [
-    [0, 0], [0.07, 0], [0.36, 80], [0.78, 250], [0.96, FRAME_COUNT - 1], [1, FRAME_COUNT - 1],
+    [0, 0], [0.05, 0], [0.34, 100], [0.72, 238], [0.8, 262], [0.96, FRAME_COUNT - 1], [1, FRAME_COUNT - 1],
   ];
 
   const canvas = document.getElementById('film');
